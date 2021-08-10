@@ -1,1 +1,1 @@
-# Welcome to the fullstack-graphql-react-node-tutorial wiki!
+# Создание fullstack web приложения на React + Node + GraphQL

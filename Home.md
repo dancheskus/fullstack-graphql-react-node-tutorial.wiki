@@ -6,7 +6,7 @@
 В этом уроке мы разберем, как создать полноценное fullstack приложение в котором будет backend на node.js, frontend на React и база данных PostgreSQL. Для общения сервера с frontend'ом будет использоваться GraphQL. Так же мы разберем несколько полезных библиотек, которые упростят написание GraphQL запросов. Как на бэке, так и на фронте будем использовать TypeScript.
 
 ## Содержание
-Создание базы данных
+[Создание базы данных](https://github.com/dancheskus/fullstack-graphql-react-node-tutorial/wiki/db-creating)
 
 Первичная настройка бэкенда
 
